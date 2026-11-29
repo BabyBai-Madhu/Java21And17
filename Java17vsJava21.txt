@@ -1,0 +1,47 @@
+
+Feature                  Java 17                                    Java 21
+------------------------------------------------------------------------------
+
+Virtual Threads                  No                                   Yes
+
+Record Patterns                 Preview                                 yes
+
+Pattern Matching for Switch      Preview                                Yes
+
+Sealed Classes                    yes                                   yes
+
+Sequenced Collections             No                                     Yes
+
+String Templates                  No                                     Yes
+
+
+
+java 17
+---------
+1) sealed class : To restrict class to extend or interface to implement.
+
+ eg : public abstract sealed class Shape permits Circle, Rectangle {  //shape class can only extend circle or rectangle
+          // Class implementation
+      }
+
+      public final class Circle extends Shape {
+          // Class implementation
+      }
+
+      public final class Rectangle extends Shape {
+          // Class implementation
+      }
+
+     -  sealed: Used to declare a sealed class or interface.
+     -  permits: Specifies the classes or interfaces that are allowed to extend or implement the sealed class/interface.
+     -  final: Used to declare that no further subclassing is allowed.
+      - non-sealed: Used to declare that further subclassing is allowed.
+
+2)  text blocks
+
+3) Strong encapsulation :  Java 17 enforces strong encapsulation of JDK internals by default.
+                           - This means that access to internal APIs is restricted unless explicitly allowed.
+                           - You can enable access to internal APIs using the --add-opens JVM option.
+
+                       ///  java --add-opens java.base/java.lang=ALL-UNNAMED -jar myapp.jar
+

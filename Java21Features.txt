@@ -1,0 +1,58 @@
+Java 21 features  - final in this long-term support (LTS) release of September 19, 2023
+------------------
+1) virtual threads,
+2) record patterns,
+3) pattern matching for switch and
+4) String Template
+5) Sequenced Collections - You can easily access the first and last elements of a collection and reverse its order
+       methods :
+         getFirst(),  getLast(),
+         addFirst(), addLast(),
+         removeFirst(), removeLast(),
+         reversed().
+
+
+         eg : List<String> names = new ArrayList<>();
+
+              names.add("John");
+              names.add("David");
+              names.add("Sam");
+
+              System.out.println(names.getFirst());
+              System.out.println(names.getLast());
+
+         old :  List<String> names = new ArrayList<>();
+
+                names.add("John");
+                names.add("David");
+                names.add("Sam");
+
+                // Get first element
+                System.out.println(names.get(0));   ///old
+
+                // Get last element
+                System.out.println(names.get(names.size() - 1));     //old
+
+
+
+
+------------------------------------
+1) Jakarta import-- import jakarta.persistence.Entity;   //jakarta new instead of javax
+             old  : import javax.persistence.Entity;
+
+2) Redis   prop file ---spring.data.redis.host     // extra data.
+             old :      spring.redis.host
+
+3) lombok version -- 1.18.* or newer
+4) Spring boot -----3.2.* or newer
+5) maven -----3.6.3 or newer
+
+6) KafkaHeader - RECIEVED-KEY
+               old : RECIEVED-MESSAGE-KEY
+               also, @KafkaListner
+7) swagger - new OpenAI class
+               includes - info,description, version
+
+
+
+

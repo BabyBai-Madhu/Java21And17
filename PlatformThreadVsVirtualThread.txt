@@ -1,0 +1,26 @@
+PlatformThread(multiThreading)                                    VirtualThread
+------------------------------------------------------------------------------------
+1) Not light weight bcz depends on OS and it needs           1) Lightweight bcz everything managed by JVM directly
+memory, resources and all                                      - VT's are on top of platform thread
+                                                               - We can use PT in VT.
+                                                               - scalable concurrency
+
+2) Managed by OS(with jvm support)                            2) Managed by JVM directly
+
+3) thread creation is Expensive                                                 3) cheap
+
+4) Fixed size reserved by the OS                             4) memory grows
+
+5) Can handle thousand thread at a time                      5) millions of threads tat a time
+
+6) good for background process, CPU work                     6) blocking I/O tasks(db call, RESt API, kafka etc)
+
+7) Faster                                                    8) slow
+
+9)   CPU execution fast                                       9) Virtual threads improve concurrency and scalability, not raw CPU execution speed."
+
+
+
+Concurrency = One person cooking multiple dishes by switching between them.(i/o , kafka, db etc)
+
+Parallelism = Multiple chefs cooking different dishes at the same time.(cpu task/platform threads)
